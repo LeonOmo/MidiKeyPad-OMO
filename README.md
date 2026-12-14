@@ -52,9 +52,9 @@ The PCB in KiCAD
 
 ## Case
 
-<img width="406" height="375" alt="Screenshot 2026-10-21 182320" src="https://github.com/user-attachments/assets/d155bfc1-f41d-4ef0-83b2-a8d0c4677ccb" />
+<img width="581" height="485" alt="Screenshot 2026-12-14 191238" src="https://github.com/user-attachments/assets/c8a42298-6620-4bdf-9557-fada8a213bf1" />
+<img width="731" height="593" alt="Screenshot 2026-12-14 191229" src="https://github.com/user-attachments/assets/f6fb7e23-2ba7-4a9b-8a21-c6b250c1e077" />
 
-<img width="406" height="375" alt="Screenshot 2026-10-21 182348" src="https://github.com/user-attachments/assets/4f7bcbdd-476a-45de-936f-799c287c5cd9" />
 
 ## Extra
 
