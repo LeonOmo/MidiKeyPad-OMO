@@ -52,6 +52,8 @@ The PCB in KiCAD
 
 ## Case
 
+https://cad.onshape.com/documents/094968fce34e9aab5a1f2393/w/caf22d6de47d36be16e959e0/e/c05290b9d0ff3e74667c5e7b
+
 <img width="581" height="485" alt="Screenshot 2026-12-14 191238" src="https://github.com/user-attachments/assets/c8a42298-6620-4bdf-9557-fada8a213bf1" />
 <img width="731" height="593" alt="Screenshot 2026-12-14 191229" src="https://github.com/user-attachments/assets/f6fb7e23-2ba7-4a9b-8a21-c6b250c1e077" />
 
